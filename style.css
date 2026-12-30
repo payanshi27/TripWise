@@ -1,41 +1,41 @@
 :root {
-    --bg: #f6f1e7;              /* warm cream canvas */
-    --surface: #fbf8f2;         /* crisp journal paper */
-    --surface-alt: #efe8da;     /* muted sand */
-    --text: #232724;            /* charcoal */
-    --muted: #5f665f;           /* muted olive-charcoal */
-    --border: #ddd4c2;          /* warm sand border */
-    --primary: #1f3d32;         /* deep forest green */
-    --primary-hover: #162d24;   /* darker pine */
-    --primary-soft: #e1e8e2;    /* soft sage tint */
-    --accent: #6c8472;          /* sage */
-    --danger: #9e3a2b;          /* terracotta red */
-    --danger-soft: #f6e3df;
-    --warning: #9a6518;         /* warm ochre */
-    --warning-soft: #f7ecd5;
-    --success: #2f5e47;
-    --shadow: 0 8px 28px rgba(31, 61, 50, 0.06);
+    --bg: #eef4f6;              /* soft mist canvas */
+    --surface: #ffffff;         /* crisp white cards */
+    --surface-alt: #e3eef1;     /* cool seafoam mist */
+    --text: #0f2936;            /* deep ocean ink */
+    --muted: #4b6774;           /* coastal slate */
+    --border: #c9dde3;          /* mist border */
+    --primary: #0b4f6c;         /* deep ocean */
+    --primary-hover: #083c52;   /* darker ocean */
+    --primary-soft: #d9f0ee;    /* seafoam tint */
+    --accent: #1f8a8c;          /* teal accent */
+    --danger: #b53f4b;          /* coral red */
+    --danger-soft: #fbe6e8;
+    --warning: #a16207;         /* warm amber */
+    --warning-soft: #fef3c7;
+    --success: #157f6c;
+    --shadow: 0 8px 28px rgba(11, 79, 108, 0.08);
     --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
 }
 
 body.dark {
-    --bg: #151c18;              /* deep forest charcoal */
-    --surface: #1d2621;         /* dark pine card */
-    --surface-alt: #243029;     /* elevated moss */
-    --text: #f1ece2;            /* warm parchment ink */
-    --muted: #a4afa5;           /* soft sage-grey */
-    --border: #324038;          /* muted forest border */
-    --primary: #89a58f;         /* luminous sage */
-    --primary-hover: #9fb8a4;
-    --primary-soft: rgba(137, 165, 143, 0.16);
-    --accent: #b8a88d;          /* warm sand accent */
-    --danger: #e48f82;
-    --danger-soft: rgba(228, 143, 130, 0.16);
-    --warning: #e2b86f;
-    --warning-soft: rgba(226, 184, 111, 0.16);
-    --success: #86b898;
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.34);
+    --bg: #081820;              /* midnight ocean */
+    --surface: #0f2530;         /* deep sea card */
+    --surface-alt: #163340;     /* elevated teal-slate */
+    --text: #ecf6f7;            /* crisp mist white */
+    --muted: #93b4be;           /* seafoam grey */
+    --border: #234756;          /* ocean border */
+    --primary: #4db8b5;         /* luminous seafoam teal */
+    --primary-hover: #67c9c6;
+    --primary-soft: rgba(77, 184, 181, 0.16);
+    --accent: #7fd1cf;          /* bright seafoam */
+    --danger: #f28b95;
+    --danger-soft: rgba(242, 139, 149, 0.16);
+    --warning: #f0c26b;
+    --warning-soft: rgba(240, 194, 107, 0.16);
+    --success: #5fd1b8;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
 }
 
 * {
@@ -153,7 +153,7 @@ h1, h2, h3 {
 }
 
 body.dark .brand-logo {
-    color: #151c18;
+    color: #081820;
 }
 
 .brand-title {
@@ -238,12 +238,12 @@ body.dark .brand-title {
 
 .nav-btn.active {
     background: var(--primary);
-    color: #fbf8f2;
+    color: #ffffff;
     font-weight: 600;
 }
 
 body.dark .nav-btn.active {
-    color: #151c18;
+    color: #081820;
 }
 
 .workspace {
@@ -326,11 +326,11 @@ body.dark .nav-btn.active {
 
 .btn-primary {
     background: var(--primary);
-    color: #fbf8f2;
+    color: #ffffff;
 }
 
 body.dark .btn-primary {
-    color: #151c18;
+    color: #081820;
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -1024,7 +1024,7 @@ body.dark .day-header h3 {
     position: fixed;
     inset: 0;
     z-index: 40;
-    background: rgba(21, 28, 24, 0.58);
+    background: rgba(8, 24, 32, 0.58);
     backdrop-filter: blur(2px);
     display: flex;
     align-items: center;
@@ -1053,7 +1053,7 @@ body.dark .day-header h3 {
 /* Toast */
 .toast {
     background: var(--primary);
-    color: #fbf8f2;
+    color: #ffffff;
     padding: 11px 18px;
     border-radius: 10px;
     font-size: 0.88rem;
@@ -1066,7 +1066,7 @@ body.dark .day-header h3 {
 }
 
 body.dark .toast {
-    color: #151c18;
+    color: #081820;
 }
 
 /* Footer */

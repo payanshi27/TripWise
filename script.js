@@ -2,16 +2,16 @@ const STORAGE_KEY = "tripwise-app-data-v1";
 const THEME_KEY = "tripwise-theme";
 
 const CURRENCIES = {
-    INR: "INR — Indian Rupee",
-    USD: "USD — US Dollar",
+    INR: "INR — Rupee",
+    USD: "USD — Dollar",
     EUR: "EUR — Euro",
-    GBP: "GBP — British Pound",
-    JPY: "JPY — Japanese Yen",
-    AUD: "AUD — Australian Dollar",
-    CAD: "CAD — Canadian Dollar",
-    SGD: "SGD — Singapore Dollar",
-    CHF: "CHF — Swiss Franc",
-    THB: "THB — Thai Baht"
+    GBP: "GBP — Pound",
+    JPY: "JPY — Yen",
+    AUD: "AUD — A$",
+    CAD: "CAD — C$",
+    SGD: "SGD — S$",
+    CHF: "CHF — Franc",
+    THB: "THB — Baht"
 };
 
 const COUNTRY_CURRENCY = {
